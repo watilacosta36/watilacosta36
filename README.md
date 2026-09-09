@@ -4,6 +4,7 @@
 📍 Fortaleza, CE — Brasil  
 🎓 Formado em Análise e Desenvolvimento de Sistemas  
 🎓 Pós-graduado em Engenharia DevOps 
+🎓 Pós-graduação em andamento em Inteligência Artificial em Business 
 📆 +7 anos de experiência em desenvolvimento de software  
 
 ---
@@ -27,7 +28,7 @@ Sou um engenheiro de software com sólida experiência em desenvolvimento backen
 ## 📫 Contato
 
 - 📧 watilafreire26@gmail.com  
-- 💼 [LinkedIn](https://www.linkedin.com/in/watilacosta/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/watilacosta36/)
 
 ---
 
