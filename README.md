@@ -4,7 +4,7 @@
 📍 Fortaleza, CE — Brasil  
 🎓 Formado em Análise e Desenvolvimento de Sistemas  
 🎓 Pós-graduado em Engenharia DevOps   
-🎓 Engenharia de IA Generativa, Prompt Engineering e Processamento de Linguagem Natural
+🎓 Engenharia de IA Generativa, Prompt Engineering e Processamento de Linguagem Natural    
 📆 +7 anos de experiência em desenvolvimento de software  
 
 ---
